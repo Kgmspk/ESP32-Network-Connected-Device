@@ -21,8 +21,16 @@ An ESP32 firmware project that reads sensor data every 5 seconds, publishes JSON
 
 ## Evidence of Data Arrival
 
-### 1. Serial Monitor (Live → Offline Buffering → Reconnect → Flush)
-![Serial Monitor Log](serial_monitor.png)
+### 1. Live Publishing (`"buffered": false`)
+**Serial Monitor**
+![Serial Monitor Live](serial_monitor.png)
 
-### 2. HiveMQ MQTT Web Client (Continuous Sequence Recovery)
-![HiveMQ Web Client Delivery](mqtt_webclient.png)
+**HiveMQ MQTT Web Client**
+![HiveMQ Live Delivery](mqtt_webclient.png)
+
+### 2. Offline Buffering, Reconnect & Flush (`"buffered": true`)
+**Serial Monitor**
+![Serial Monitor Buffered Flush](serial_monitor1.png)
+
+**HiveMQ MQTT Web Client**
+![HiveMQ Buffered Delivery](mqtt_webclient1.png)
